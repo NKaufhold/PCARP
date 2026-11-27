@@ -70,11 +70,7 @@ pip install -r python/requirements.txt
 ## Tulip Framework
 
 - The **Tulip framework** is required.  
-  _Pro tip:_ Since the `tulipgui` package has been discontinued, you’ll need to download a full Tulip build and unzip it. The GUI package is still bundled inside—just reference it via your `PYTHONPATH`:
-
-```
-export PYTHONPATH="/path/to/build/library/tulip-python/bindings/tulip-gui/tulipgui_module:$PYTHONPATH"
-```
+  _Pro tip:_ Since the `tulipgui` package has been discontinued, you’ll need to download a full Tulip build and unzip it. The GUI package is still bundled inside—just reference it via your `PYTHONPATH`.
 
 ---
 
