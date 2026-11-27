@@ -119,9 +119,10 @@ cd otkt-gen
 make run
 ```
 
+(Modified by Natalie Kaufhold, 2026)
 From another terminal, run the entrypoint.
 ```
-python3 python/UXsim-test.py
+python3 python/uxsim.py
 ```
 The collector can be stopped. Kieker logs have been created in `/tmp`.
 
