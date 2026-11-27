@@ -57,6 +57,13 @@ If you choose to work from your own environment rather than a containerized or p
 
 ## Python Dependencies
 
+(Modified by Natalie Kaufhold, 2026)
+- Install the all dependencies of `python/requirements.txt`:
+
+```
+pip install -r python/requirements.txt
+```
+
 - Additional Python modules may be required depending on the application.  
   _Please refer to each app’s `requirements.txt` or documentation for details._
 
