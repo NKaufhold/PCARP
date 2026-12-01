@@ -126,11 +126,23 @@ cd otkt-gen
 make run
 ```
 
-From another terminal, run the entrypoint.
+(Modified by Natalie Kaufhold, December 2026)
+From another terminal, run the entrypoint of your application, e.g. the given example:
 ```
 python3 python/UXsim-test.py
 ```
 The collector can be stopped. Kieker logs have been created in `/tmp`.
+
+If the resulting traces are empty, add the following code to your entrypoint in order to start Kieker's exporter:
+````python
+def setupTraceProvider():
+    provider = TracerProvider()
+    provider.add_span_processor(SimpleSpanProcessor(KiekerTcpExporter()))
+    provider.add_span_processor(IncrementAttributeSpanProcessor())
+    trace.set_tracer_provider(provider)
+
+setupTraceProvider()
+```
 
 ## Running the Pipeline
 
