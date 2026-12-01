@@ -134,7 +134,7 @@ python3 python/UXsim-test.py
 The collector can be stopped. Kieker logs have been created in `/tmp`.
 
 If the resulting traces are empty, add the following code to your entrypoint in order to start Kieker's exporter:
-````python
+```python
 def setupTraceProvider():
     provider = TracerProvider()
     provider.add_span_processor(SimpleSpanProcessor(KiekerTcpExporter()))
