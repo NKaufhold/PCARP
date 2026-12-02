@@ -1,6 +1,7 @@
+# (Modified by Natalie Kaufhold, December 2026)
 from opentelemetry import trace
 from opentelemetry.sdk.trace import TracerProvider
-from opentelemetry.sdk.trace.export import BatchSpanProcessor, SimpleSpanProcessor
+from opentelemetry.sdk.trace.export import SimpleSpanProcessor
 
 from otkt.kieker.KiekerExporter import KiekerTcpExporter
 from otkt.kieker.KiekerProcessor import IncrementAttributeSpanProcessor

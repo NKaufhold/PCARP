@@ -1,5 +1,5 @@
+# (Modified by Natalie Kaufhold, December 2026)
 from opentelemetry.sdk.trace import SpanProcessor
-from opentelemetry import trace
 from opentelemetry.trace import Span
 import threading
 
