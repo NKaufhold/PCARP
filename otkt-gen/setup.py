@@ -1,3 +1,4 @@
+# (Modified by Natalie Kaufhold, December 2026)
 from setuptools import setup, find_packages
 
 setup(
@@ -11,7 +12,7 @@ setup(
         "opentelemetry-sdk==1.18.0",
         "opentelemetry-exporter-otlp==1.18.0",
         "opentelemetry-instrumentation==0.40b0",
-        "kiekerforpython",
+        "kieker-monitoring-for-python",
     ],
     classifiers=[
         "Programming Language :: Python :: 3",
