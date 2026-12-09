@@ -6,7 +6,7 @@
         url = https://github.com/kieker-monitoring/GGVIS.git
 [submodule "Otkt-Instrument"]
         path = tools/Otkt-Instrument
-        url = https://github.com/kieker-monitoring/OtktInst.git
+        url = https://github.com/NKaufhold/OtktInst.git
 [submodule "apps/numpy"]
 	path = apps/numpy
 	url = https://github.com/numpy/numpy.git
