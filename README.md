@@ -157,5 +157,6 @@ Run the pipeline script as follows:
 - `<static-logs>` : Path to static analysis logs
 - `<analysis-name>` : Custom name for the output directory
 
+(Modified by Natalie Kaufhold, December 2026)
 Once complete, you can view the generated graph at:
-`<analysis-name>/mvis_combined/output.pdf`
+`bin/<analysis-name>/mvis_combined/output.pdf`
